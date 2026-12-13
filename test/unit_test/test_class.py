@@ -1,5 +1,5 @@
 import pytest
-from backend.my-flask-api.app import Item
+from backend.flask.app import Item
 
 # Correct item creation
 
